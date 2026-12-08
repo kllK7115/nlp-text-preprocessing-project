@@ -1,0 +1,146 @@
+{
+  "word_vocab": {
+    "<UNK>": 0,
+    "data": 1,
+    "from": 2,
+    "learn": 3,
+    "matters": 4,
+    "models": 5,
+    "need": 6,
+    "nlp": 7,
+    "quality": 8,
+    "text": 9
+  },
+  "test_tokens": [
+    {
+      "token": "new",
+      "id": 0,
+      "out_of_vocabulary": true,
+      "subword_pieces": [
+        "n",
+        "e",
+        "<UNK>",
+        "</w>"
+      ]
+    },
+    {
+      "token": "models",
+      "id": 5,
+      "out_of_vocabulary": false,
+      "subword_pieces": [
+        "models</w>"
+      ]
+    },
+    {
+      "token": "process",
+      "id": 0,
+      "out_of_vocabulary": true,
+      "subword_pieces": [
+        "p",
+        "r",
+        "o",
+        "<UNK>",
+        "e",
+        "s",
+        "s</w>"
+      ]
+    },
+    {
+      "token": "multilingual",
+      "id": 0,
+      "out_of_vocabulary": true,
+      "subword_pieces": [
+        "m",
+        "u",
+        "l",
+        "t",
+        "i",
+        "l",
+        "i",
+        "n",
+        "<UNK>",
+        "u",
+        "a",
+        "l",
+        "</w>"
+      ]
+    },
+    {
+      "token": "text",
+      "id": 9,
+      "out_of_vocabulary": false,
+      "subword_pieces": [
+        "te",
+        "x",
+        "t</w>"
+      ]
+    }
+  ],
+  "word_oov_count": 3,
+  "bpe_merges": [
+    [
+      "a",
+      "t"
+    ],
+    [
+      "s",
+      "</w>"
+    ],
+    [
+      "t",
+      "e"
+    ],
+    [
+      "a",
+      "</w>"
+    ],
+    [
+      "at",
+      "a</w>"
+    ],
+    [
+      "d",
+      "ata</w>"
+    ],
+    [
+      "d",
+      "e"
+    ],
+    [
+      "de",
+      "l"
+    ],
+    [
+      "del",
+      "s</w>"
+    ],
+    [
+      "m",
+      "o"
+    ],
+    [
+      "mo",
+      "dels</w>"
+    ],
+    [
+      "t",
+      "</w>"
+    ]
+  ],
+  "unseen_word_with_known_characters": {
+    "word": "textdata",
+    "pieces": [
+      "te",
+      "x",
+      "t",
+      "data</w>"
+    ]
+  },
+  "normalization_example": "الي الان",
+  "task_aware_example": {
+    "order_ids_for_routing": [
+      "ORD-1234"
+    ],
+    "privacy_export": "للاستفسار عن طلب <ORDER_ID> راسل <EMAIL>"
+  }
+}
